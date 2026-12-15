@@ -3,6 +3,11 @@
     {
       "fecha": "15/12/2026",
       "visibility": "socios_asesores",
+      "resumen": "Rocío Pérez Ortiz cuota 4 ($522.088,35, vencida el 19/11) registrada como PAGADA; fecha y comprobante pendientes de carga. Quedan la cuota 5 (vence 19/12) y la 6 (19/01/2027)."
+    },
+    {
+      "fecha": "15/12/2026",
+      "visibility": "socios_asesores",
       "resumen": "Moroni períodos 13 y 14 registrados como PAGADOS (USD 203,84 + USD 197,26 de intereses, capital USD 20.000 intacto). Fecha, TC real y monto en pesos de cada pago pendientes de carga. Próximo: período 15, vence el 15/01/2027 por USD 203,84."
     },
     {
@@ -34,11 +39,6 @@
       "fecha": "16/10/2026",
       "visibility": "socios_asesores",
       "resumen": "Ajustes del pipeline y el flujo: GBM-BCCR confirmado (USD 57.600, a mes vencido; falta fecha de inicio, se estima noviembre) y GBM HyperAutomation y OC Piloto caídos, fuera del flujo. Macro cuota 5 pagada con Personal Pay. Plan de Carolina sin fecha de inicio (lo está revisando). Pago adeudado a Sara programable para noviembre. Intereses de ARCA sin recalcular hasta consolidar."
-    },
-    {
-      "fecha": "16/10/2026",
-      "visibility": "socios_asesores",
-      "resumen": "Corrección: las dos facturas de Sociedades Americanas (INV-0001169 y INV-0001170, USD 1.250 en total) figuraban como pagadas y están adeudadas por d-Vops LLC. Corresponden a los impuestos 2025 presentados ante el IRS en septiembre 2026 para evitar multas."
     }
   ],
   "proposito": "Lista rotativa de las últimas actualizaciones de datos incorporadas al Commons. Se muestra al entrar al chat para invitar a preguntar sobre lo último cargado. Cada item tiene su propio campo 'visibility' — el Worker filtra por nivel de sesión igual que con el resto de los datamarts (socios/asesores/contador ven todo; inversores y demo solo los items 'publico').",

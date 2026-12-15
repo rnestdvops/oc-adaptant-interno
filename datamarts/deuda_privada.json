@@ -282,7 +282,7 @@
       "cuil": "27-40592349-7"
     },
     "deudora": "BHP SA",
-    "estado_acuerdo": "En pago — cuotas 1 a 3 abonadas (19/08/2026, 22/09/2026 y 19/10/2026). A homologar ante SECLO / Ministerio de Trabajo (art. 241 LCT).",
+    "estado_acuerdo": "En pago — cuotas 1 a 4 abonadas (19/08/2026, 22/09/2026, 19/10/2026 y la cuota 4 informada por Ernesto el 15/12/2026). A homologar ante SECLO / Ministerio de Trabajo (art. 241 LCT).",
     "contexto_propuesta": "Cierre planteado en el marco del concurso preventivo de BHP, más de un año y medio sin ventas nuevas, planta reducida a dos personas y embargos de ARCA sobre las cuentas — planteado como alternativa con más previsibilidad jurídica frente a una discusión posterior sobre causa de despido.",
     "rubros": {
       "gratificacion_por_cese_ars": 3132530.1,
@@ -324,7 +324,9 @@
         "n": 4,
         "vencimiento": "2026-11-19",
         "monto": 522088.35,
-        "estado": "pendiente"
+        "estado": "pagado",
+        "fecha_pago": "[no disponible — pendiente de carga]",
+        "nota": "Pagada, informado por Ernesto el 15/12/2026. Fecha de pago y N° de operación MP [no disponible — pendiente de carga]."
       },
       {
         "n": 5,
@@ -339,7 +341,7 @@
         "estado": "pendiente"
       }
     ],
-    "ultimo_pagado": "2026-10-19",
+    "ultimo_pagado": "cuota 4 (informada por Ernesto el 2026-12-15; fecha real de pago [no disponible — pendiente de carga])",
     "pagos_realizados": [
       {
         "n": 1,
@@ -372,6 +374,13 @@
         "mp_operacion": "184071751093",
         "codigo_identificacion": "86VRPQ2GXP7WZXXG9GLY0M",
         "nota": "Comprobante MP 19/10/2026 23:56hs, día del vencimiento de la cuota 3."
+      },
+      {
+        "n": 4,
+        "monto_ars": 522088.35,
+        "estado": "pagado",
+        "fecha_pago": "[no disponible — pendiente de carga]",
+        "nota": "Pagada, informado por Ernesto el 15/12/2026. Canal, fecha, N° de operación y comprobante [no disponible — pendiente de carga]. Venció el 19/11/2026."
       }
     ]
   },
