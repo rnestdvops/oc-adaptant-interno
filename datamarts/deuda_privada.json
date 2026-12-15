@@ -20,7 +20,7 @@
     "tasa_compensatoria_tna": 12,
     "tasa_moratoria_mensual_sobre_impago": 1,
     "modalidad_vigente": "Intereses el 15 de cada mes en pesos al TC del día. Capital intacto (Opción B).",
-    "ultimo_pagado": "período 14 (informado por Ernesto el 2026-12-15; fecha real de pago [no disponible — pendiente de carga])",
+    "ultimo_pagado": "2026-12-15",
     "pendiente_actual": {
       "periodo": 15,
       "desde": "2026-12-15",
@@ -176,7 +176,10 @@
         "dias": 31,
         "interes_usd": 203.84,
         "estado": "pagado",
-        "nota": "Pagado, informado por Ernesto el 15/12/2026. Fecha de pago, TC real, monto en pesos y comprobante [no disponible — pendiente de carga]. Referencia previa: TC 1.535 ≈ $312.894. Venció el 15/11/2026; no se registró interés moratorio sobre el atraso."
+        "canal": "Belo",
+        "fecha_pago": "2026-12-15",
+        "pago_conjunto_periodos_13_y_14_ars": 700000,
+        "nota": "Pagado el 15/12/2026 13:22hs en un único pago de $700.000 que cubre los períodos 13 y 14 (Belo, cuenta Ernesto Raúl Corona → MP Diego Héctor Moroni, CVU 0000003100000760068821, operación 255506857, Coelsa 3D5W612EWV05P8VO2GXYVR). 30 días después del vencimiento (15/11); no se registró interés moratorio. TC real y reparto del monto por período [no disponible — pendiente de carga]."
       },
       {
         "n": 14,
@@ -185,7 +188,10 @@
         "dias": 30,
         "interes_usd": 197.26,
         "estado": "pagado",
-        "nota": "Pagado, informado por Ernesto el 15/12/2026 junto con el período 13. Fecha de pago, TC real, monto en pesos y comprobante [no disponible — pendiente de carga]. Vencimiento 15/12/2026."
+        "canal": "Belo",
+        "fecha_pago": "2026-12-15",
+        "pago_conjunto_periodos_13_y_14_ars": 700000,
+        "nota": "Pagado el 15/12/2026 13:22hs, día del vencimiento, en el mismo pago de $700.000 del período 13 (operación 255506857). TC real y reparto del monto por período [no disponible — pendiente de carga]. Los dos períodos suman USD 401,10: $700.000 implica un TC ≈ 1.745 si cubre solo intereses — verificar."
       }
     ]
   },
@@ -282,7 +288,7 @@
       "cuil": "27-40592349-7"
     },
     "deudora": "BHP SA",
-    "estado_acuerdo": "En pago — cuotas 1 a 4 abonadas (19/08/2026, 22/09/2026, 19/10/2026 y la cuota 4 informada por Ernesto el 15/12/2026). A homologar ante SECLO / Ministerio de Trabajo (art. 241 LCT).",
+    "estado_acuerdo": "En pago — cuotas 1 a 4 abonadas (19/08/2026, 22/09/2026, 19/10/2026 y 15/12/2026). A homologar ante SECLO / Ministerio de Trabajo (art. 241 LCT).",
     "contexto_propuesta": "Cierre planteado en el marco del concurso preventivo de BHP, más de un año y medio sin ventas nuevas, planta reducida a dos personas y embargos de ARCA sobre las cuentas — planteado como alternativa con más previsibilidad jurídica frente a una discusión posterior sobre causa de despido.",
     "rubros": {
       "gratificacion_por_cese_ars": 3132530.1,
@@ -325,8 +331,9 @@
         "vencimiento": "2026-11-19",
         "monto": 522088.35,
         "estado": "pagado",
-        "fecha_pago": "[no disponible — pendiente de carga]",
-        "nota": "Pagada, informado por Ernesto el 15/12/2026. Fecha de pago y N° de operación MP [no disponible — pendiente de carga]."
+        "fecha_pago": "2026-12-15",
+        "mp_operacion": "194307116793",
+        "nota": "Pagada el 15/12/2026 13:28hs, 26 días después del vencimiento (19/11). No se registró interés moratorio."
       },
       {
         "n": 5,
@@ -341,7 +348,7 @@
         "estado": "pendiente"
       }
     ],
-    "ultimo_pagado": "cuota 4 (informada por Ernesto el 2026-12-15; fecha real de pago [no disponible — pendiente de carga])",
+    "ultimo_pagado": "2026-12-15",
     "pagos_realizados": [
       {
         "n": 1,
@@ -378,9 +385,14 @@
       {
         "n": 4,
         "monto_ars": 522088.35,
+        "canal": "Mercado Pago",
+        "fecha_pago": "2026-12-15",
         "estado": "pagado",
-        "fecha_pago": "[no disponible — pendiente de carga]",
-        "nota": "Pagada, informado por Ernesto el 15/12/2026. Canal, fecha, N° de operación y comprobante [no disponible — pendiente de carga]. Venció el 19/11/2026."
+        "cuenta_origen": "MP BHP SA (CVU 0000003100056579174413)",
+        "cuenta_destino": "Perez Orti Rocio Bele — BBVA Argentina, CBU 0170072540000052244315",
+        "mp_operacion": "194307116793",
+        "codigo_identificacion": "ORD6LEN8MGKLZKKGNM1Y30",
+        "nota": "Comprobante MP 15/12/2026 13:28hs, cuota 4 (vencida el 19/11/2026)."
       }
     ]
   },
@@ -459,12 +471,12 @@
       "estado": "Sin impacto",
       "razon": "BHP removida del listado (saldo a favor dic/ene)"
     },
-    "estado_general": "AL DÍA frente al banco según Ernesto (cuota 6 cubierta con dinero de Juan Corona, titular formal); pendiente de regularizar con él junto con la cuota 7 en noviembre",
+    "estado_general": "AL DÍA según Ernesto (15/12/2026): cuotas 6 y 7 pagadas (cuota 6 cubierta en octubre con dinero de Juan Corona, titular formal; regularizada en noviembre). Falta conciliar el monto exacto pagado con el banco.",
     "proximo_vencimiento": {
-      "cuota": 6,
-      "fecha": "2026-10-17",
+      "cuota": 8,
+      "fecha": "2026-12-16",
       "monto_neto": 3958749,
-      "nota": "Cuota 6 sin pagar por BHP pero cubierta con dinero de Juan Corona; se paga junto con la cuota 7 (vence 16/11) en noviembre."
+      "nota": "Cuotas 6 y 7 ya pagadas (18/11/2026). Cuota 8 pendiente."
     },
     "cronograma": [
       {
@@ -561,7 +573,7 @@
         "capital": 3274048,
         "interes": 684701,
         "neto_a_pagar": 3958749,
-        "estado": "NO PAGADA por BHP, pero CUBIERTA con dinero de Juan Corona (titular formal del préstamo, hermano de Ernesto) — informado por Ernesto el 29/10/2026. Pendiente de regularizar: se paga junto con la cuota 7 en noviembre, cuando entre el próximo ingreso."
+        "estado": "PAGADA — cubierta en octubre con dinero de Juan Corona (titular formal del préstamo, hermano de Ernesto) y regularizada en noviembre junto con la cuota 7 (Ernesto informó el 15/12/2026 que cuotas 6 y 7 están pagadas). Comprobante de la cuota 7 abajo: el pago conjunto cargado es de $7.000.000, menor a las dos cuotas ($7.917.498); Ernesto habló de $7.500.000 en total — el comprobante del resto [no disponible — pendiente de carga]."
       },
       {
         "n": 7,
@@ -570,7 +582,23 @@
         "capital": 3364085,
         "interes": 594664,
         "neto_a_pagar": 3958749,
-        "estado": "pendiente"
+        "pagos": [
+          {
+            "fecha": "2026-11-18",
+            "hora": "11:18",
+            "monto": 7000000,
+            "canal": "Lemon (Digifin)",
+            "cuenta_origen": "Lemon — Ernesto Raúl Corona",
+            "destinatario": "Equinus Srl",
+            "cuit_destinatario": "30-70885325-5",
+            "banco_destino": "Banco Macro S.A.",
+            "cbu_destinatario": "2850322430094215460691",
+            "coelsa_id": "Z6OLMDN37DY6X6O59E7RQ5",
+            "id_transaccion": "9bc907dd-2a6c-4c4e-8cd3-3cc7fc478cd4",
+            "nota": "Pago conjunto de las cuotas 6 y 7 (comprobante Lemon 18/11/2026, 2 días después del vencimiento de la cuota 7). $7.000.000 contra $7.917.498 de las dos cuotas; Ernesto informó $7.500.000 en total — comprobante de los $500.000 restantes [no disponible — pendiente de carga]."
+          }
+        ],
+        "estado": "PAGADA (con la cuota 6) — $7.000.000 el 18/11/2026 vía Lemon a Equinus Srl; ver nota del pago sobre la diferencia con las dos cuotas."
       },
       {
         "n": 8,

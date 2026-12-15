@@ -3,6 +3,11 @@
     {
       "fecha": "15/12/2026",
       "visibility": "socios_asesores",
+      "resumen": "Comprobantes cargados: Rocío cuota 4 ($522.088,35, MP 15/12); Moroni períodos 13 y 14 en un solo pago de $700.000 (Belo, 15/12); y Macro cuotas 6 y 7 con transferencia de $7.000.000 a Equinus Srl del 18/11 (Lemon). Quedan por pagar Macro cuota 8 (vence 16/12) y Rocío cuota 5 (vence 19/12)."
+    },
+    {
+      "fecha": "15/12/2026",
+      "visibility": "socios_asesores",
       "resumen": "Rocío Pérez Ortiz cuota 4 ($522.088,35, vencida el 19/11) registrada como PAGADA; fecha y comprobante pendientes de carga. Quedan la cuota 5 (vence 19/12) y la 6 (19/01/2027)."
     },
     {
@@ -34,11 +39,6 @@
       "fecha": "16/10/2026",
       "visibility": "socios_asesores",
       "resumen": "Cargada en cash_flow la proyección mensual por persona (oct 2026 – abr 2027): sin sueldos fijos, el saldo tras gastos se divide en dos. Ajustada el 16/10: Sociedades Americanas al 50 por ciento en noviembre y en diciembre, y plan IIBB excluido — unos $30.190.233 por persona hasta abril, partiendo de saldo cero. Octubre sin ingresos; los ingresos arrancan en noviembre."
-    },
-    {
-      "fecha": "16/10/2026",
-      "visibility": "socios_asesores",
-      "resumen": "Ajustes del pipeline y el flujo: GBM-BCCR confirmado (USD 57.600, a mes vencido; falta fecha de inicio, se estima noviembre) y GBM HyperAutomation y OC Piloto caídos, fuera del flujo. Macro cuota 5 pagada con Personal Pay. Plan de Carolina sin fecha de inicio (lo está revisando). Pago adeudado a Sara programable para noviembre. Intereses de ARCA sin recalcular hasta consolidar."
     }
   ],
   "proposito": "Lista rotativa de las últimas actualizaciones de datos incorporadas al Commons. Se muestra al entrar al chat para invitar a preguntar sobre lo último cargado. Cada item tiene su propio campo 'visibility' — el Worker filtra por nivel de sesión igual que con el resto de los datamarts (socios/asesores/contador ven todo; inversores y demo solo los items 'publico').",
