@@ -20,16 +20,14 @@
     "tasa_compensatoria_tna": 12,
     "tasa_moratoria_mensual_sobre_impago": 1,
     "modalidad_vigente": "Intereses el 15 de cada mes en pesos al TC del día. Capital intacto (Opción B).",
-    "ultimo_pagado": "2026-10-29",
+    "ultimo_pagado": "período 14 (informado por Ernesto el 2026-12-15; fecha real de pago [no disponible — pendiente de carga])",
     "pendiente_actual": {
-      "periodo": 13,
-      "desde": "2026-10-15",
-      "hasta": "2026-11-15",
+      "periodo": 15,
+      "desde": "2026-12-15",
+      "hasta": "2027-01-15",
       "dias": 31,
       "interes_usd": 203.84,
-      "fecha_vencimiento": "2026-11-15",
-      "tc_referencia": 1535,
-      "monto_aprox_pesos": 312894,
+      "fecha_vencimiento": "2027-01-15",
       "estado": "pendiente"
     },
     "cronograma_pagado": [
@@ -170,6 +168,24 @@
         "fecha_pago": "2026-10-29",
         "estado": "pagado",
         "nota": "Pagado 29/10/2026 16:54hs desde cuenta MP personal Ernesto (CUIT 20-22159405-4) a MP Diego Héctor Moroni. 14 días después del vencimiento (15/10). No se registró interés moratorio sobre el atraso."
+      },
+      {
+        "n": 13,
+        "desde": "2026-10-15",
+        "hasta": "2026-11-15",
+        "dias": 31,
+        "interes_usd": 203.84,
+        "estado": "pagado",
+        "nota": "Pagado, informado por Ernesto el 15/12/2026. Fecha de pago, TC real, monto en pesos y comprobante [no disponible — pendiente de carga]. Referencia previa: TC 1.535 ≈ $312.894. Venció el 15/11/2026; no se registró interés moratorio sobre el atraso."
+      },
+      {
+        "n": 14,
+        "desde": "2026-11-15",
+        "hasta": "2026-12-15",
+        "dias": 30,
+        "interes_usd": 197.26,
+        "estado": "pagado",
+        "nota": "Pagado, informado por Ernesto el 15/12/2026 junto con el período 13. Fecha de pago, TC real, monto en pesos y comprobante [no disponible — pendiente de carga]. Vencimiento 15/12/2026."
       }
     ]
   },
