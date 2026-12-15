@@ -471,12 +471,32 @@
       "estado": "Sin impacto",
       "razon": "BHP removida del listado (saldo a favor dic/ene)"
     },
-    "estado_general": "AL DÍA según Ernesto (15/12/2026): cuotas 6 y 7 pagadas (cuota 6 cubierta en octubre con dinero de Juan Corona, titular formal; regularizada en noviembre). Falta conciliar el monto exacto pagado con el banco.",
+    "estado_general": "AL DÍA a 15/12/2026: cuotas 1 a 8 pagadas (la 6 cubierta en octubre con dinero de Juan Corona y regularizada en noviembre; la 8 pagada el 15/12). Saldo con Equinus/Juan por diferencias de monto: ver conciliacion_con_equinus.",
+    "conciliacion_con_equinus": {
+      "fecha_calculo": "2026-12-15",
+      "aclaracion": "Equinus Srl es el tomador del préstamo y se identifica con Juan Corona (titular formal). Ernesto/BHP le transfiere el pago de cada cuota. Los excedentes y faltantes se miden contra el valor real de la cuota ($3.958.749) y son un saldo entre Ernesto/BHP y Equinus/Juan; el banco no los imputa a cuotas siguientes.",
+      "cuota_real_ars": 3958749,
+      "cuota_1": "pagada exacta, sin diferencia",
+      "cuotas_2_a_5": "4.000.000 cada una → +41.251 por cuota = +165.004 (la cuota 5 sin comprobante propio cargado, monto informado por Ernesto)",
+      "cuota_8": "4.000.000 el 15/12/2026 → +41.251",
+      "excedentes_acumulados_ars": 206255,
+      "cuotas_6_y_7": {
+        "real_ars": 7917498,
+        "pagado_comprobado_ars": 7000000,
+        "pagado_segun_ernesto_ars": 7500000,
+        "nota": "Comprobante Lemon 18/11/2026 por $7.000.000; Ernesto informó $7.500.000 en total — comprobante de los $500.000 restantes [no disponible — pendiente de carga]."
+      },
+      "saldo_ars": {
+        "segun_comprobantes": -711243,
+        "si_se_confirman_7500000": -211243,
+        "lectura": "Negativo = Ernesto/BHP le debe a Equinus/Juan"
+      }
+    },
     "proximo_vencimiento": {
-      "cuota": 8,
-      "fecha": "2026-12-16",
+      "cuota": 9,
+      "fecha": "2027-01-15",
       "monto_neto": 3958749,
-      "nota": "Cuotas 6 y 7 ya pagadas (18/11/2026). Cuota 8 pendiente."
+      "nota": "Cuotas 6, 7 y 8 ya pagadas. Saldo vigente con Equinus/Juan: ver conciliacion_con_equinus."
     },
     "cronograma": [
       {
@@ -607,7 +627,23 @@
         "capital": 3456597,
         "interes": 502152,
         "neto_a_pagar": 3958749,
-        "estado": "pendiente"
+        "monto_pagado_total": 4000000,
+        "pagos": [
+          {
+            "fecha": "2026-12-15",
+            "hora": "13:40",
+            "monto": 4000000,
+            "canal": "Belo",
+            "cuenta_origen": "Belo — Ernesto Raúl Corona",
+            "destinatario": "Equinus Srl",
+            "banco_destino": "Banco Macro S.A.",
+            "cbu_destinatario": "2850322430094215460691",
+            "nro_operacion": "255511932",
+            "coelsa_id": "Z4K6DVNOPQE40YG195J8LQ"
+          }
+        ],
+        "excedente_ars": 41251,
+        "estado": "PAGADA — $4.000.000 pagados el 15/12/2026 vía Belo a Equinus Srl (1 día antes del vencimiento). Excedente $41.251 a favor de Ernesto/BHP frente a Equinus."
       },
       {
         "n": 9,
