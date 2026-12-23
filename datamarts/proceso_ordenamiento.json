@@ -175,7 +175,7 @@
           "deadline_objetivo": "actualización continua",
           "estado": "parcial",
           "bloqueada_por": null,
-          "notas": "IIBB San Juan: ya hay plan de pago activo cargado (deuda_privada.json → plan_iibb_san_juan). Posible deuda en otras jurisdicciones: PENDIENTE de confirmar / mapear."
+          "notas": "IIBB San Juan: el plan de pago CADUCÓ; deuda real según reporte de Rentas del 23/12/2026: $27.933.247,80, sin regularizar (deuda_privada.json → deuda_iibb_san_juan). Posible deuda en otras jurisdicciones: PENDIENTE de confirmar / mapear."
         },
         {
           "id": "D3",

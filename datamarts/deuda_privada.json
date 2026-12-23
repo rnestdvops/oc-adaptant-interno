@@ -977,7 +977,8 @@
     "dia_vencimiento": 15,
     "primera_cuota_fecha": "2026-06-15",
     "ultima_cuota_fecha": "2028-05-15",
-    "estado_actual": "Simulación/plan cargado antes del reporte de Rentas del 23/12/2026, que muestra la deuda abierta y sin regularizar. No usar como deuda vigente (ver deuda_iibb_san_juan). Si se firmó o caducó: [no disponible — pendiente de carga].",
+    "estado": "CADUCADO",
+    "estado_actual": "Plan CADUCADO (confirmado por Ernesto el 23/12/2026). La deuda real es la del reporte de Rentas del 23/12/2026 (ver deuda_iibb_san_juan: $27.933.247,80). El cronograma se conserva solo como antecedente; fecha de caducidad [no disponible — pendiente de carga].",
     "cronograma_resumen": [
       {
         "n": 1,
