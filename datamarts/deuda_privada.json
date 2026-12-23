@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-29",
+  "last_updated": "2026-12-23",
   "data_owner": "Ernesto Corona",
   "visibility": "socios_asesores",
   "entidad": "BHP SA",
@@ -754,6 +754,214 @@
       "estado": "previsto — sin fecha exacta"
     }
   },
+  "deuda_iibb_san_juan": {
+    "organismo": "Dirección General de Rentas — Provincia de San Juan",
+    "fuente": "Reporte Estado de Deuda emitido el 23/12/2026 (BHP SA, CUIT 30-70955349-2, cuenta IB Local). Ningún renglón figura como regularizado.",
+    "fecha_reporte": "2026-12-23",
+    "moneda": "ARS",
+    "total_importe": 14664998.54,
+    "total_recargo": 13268249.26,
+    "total_punitorio": 0,
+    "total_deuda": 27933247.8,
+    "resumen_por_tributo": {
+      "IB": {
+        "descripcion": "Ingresos Brutos (incluye dos saldos a favor por $206,38)",
+        "importe": 12145085.06,
+        "recargo": 13163820.47,
+        "total": 25308905.53
+      },
+      "MC": {
+        "descripcion": "Código MC del reporte (significado [no disponible — pendiente de carga])",
+        "importe": 2209913.48,
+        "recargo": 30938.79,
+        "total": 2240852.27
+      },
+      "MU": {
+        "descripcion": "Código MU del reporte, 14 renglones (significado [no disponible — pendiente de carga])",
+        "importe": 160000.0,
+        "recargo": 33290.0,
+        "total": 193290.0
+      },
+      "MR": {
+        "descripcion": "Código MR del reporte (significado [no disponible — pendiente de carga])",
+        "importe": 150000.0,
+        "recargo": 40200.0,
+        "total": 190200.0
+      }
+    },
+    "ib_por_anio_ars": {
+      "2024": 21417350.0,
+      "2025": 3289683.13,
+      "2026": 602078.78,
+      "saldos_a_favor": -206.38
+    },
+    "detalle_ib": [
+      {
+        "anticipo": "2024-01",
+        "vencimiento": "2024-02-20",
+        "importe": 745644.94,
+        "recargo": 1307114.83,
+        "total": 2052759.77
+      },
+      {
+        "anticipo": "2024-02",
+        "vencimiento": "2024-03-20",
+        "importe": 353472.71,
+        "recargo": 585468.51,
+        "total": 938941.22
+      },
+      {
+        "anticipo": "2024-03",
+        "vencimiento": "2024-04-22",
+        "importe": 231420.78,
+        "recargo": 357853.59,
+        "total": 589274.37
+      },
+      {
+        "anticipo": "2024-04",
+        "vencimiento": "2024-05-20",
+        "importe": 217104.87,
+        "recargo": 315453.38,
+        "total": 532558.25
+      },
+      {
+        "anticipo": "2024-05",
+        "vencimiento": "2024-06-24",
+        "importe": 664957.99,
+        "recargo": 888605.31,
+        "total": 1553563.3
+      },
+      {
+        "anticipo": "2024-06",
+        "vencimiento": "2024-07-22",
+        "importe": 714884.7,
+        "recargo": 888601.68,
+        "total": 1603486.38
+      },
+      {
+        "anticipo": "2024-07",
+        "vencimiento": "2024-08-20",
+        "importe": 3103329.99,
+        "recargo": 3640206.08,
+        "total": 6743536.07
+      },
+      {
+        "anticipo": "2024-08",
+        "vencimiento": "2024-09-20",
+        "importe": 1244410.39,
+        "recargo": 1382539.94,
+        "total": 2626950.33
+      },
+      {
+        "anticipo": "2024-09",
+        "vencimiento": "2024-10-21",
+        "importe": 1258144.39,
+        "recargo": 1319793.47,
+        "total": 2577937.86
+      },
+      {
+        "anticipo": "2024-10",
+        "vencimiento": "2024-11-20",
+        "importe": 471557.7,
+        "recargo": 466370.57,
+        "total": 937928.27
+      },
+      {
+        "anticipo": "2024-11",
+        "vencimiento": "2024-12-20",
+        "importe": 192688.95,
+        "recargo": 179008.03,
+        "total": 371696.98
+      },
+      {
+        "anticipo": "2024-12",
+        "vencimiento": "2025-01-20",
+        "importe": 476013.5,
+        "recargo": 412703.7,
+        "total": 888717.2
+      },
+      {
+        "anticipo": "2025-03",
+        "vencimiento": "2025-04-21",
+        "importe": 1565850.86,
+        "recargo": 1072607.84,
+        "total": 2638458.7
+      },
+      {
+        "anticipo": "2025-04",
+        "vencimiento": "2025-05-20",
+        "importe": 339260.9,
+        "recargo": 212716.58,
+        "total": 551977.48
+      },
+      {
+        "anticipo": "2025-05",
+        "vencimiento": "2025-06-23",
+        "importe": 63660.65,
+        "recargo": 35586.3,
+        "total": 99246.95
+      },
+      {
+        "anticipo": "2026-04",
+        "vencimiento": "2026-05-20",
+        "importe": 230310.58,
+        "recargo": 49977.4,
+        "total": 280287.98
+      },
+      {
+        "anticipo": "2026-05",
+        "vencimiento": "2026-06-22",
+        "importe": 238970.13,
+        "recargo": 43970.5,
+        "total": 282940.63
+      },
+      {
+        "anticipo": "2026-06",
+        "vencimiento": "2026-07-20",
+        "importe": 33607.41,
+        "recargo": 5242.76,
+        "total": 38850.17
+      }
+    ],
+    "detalle_otros": [
+      {
+        "anticipo": "2026-0A",
+        "tributo": "MR",
+        "vencimiento": "2026-03-30",
+        "total": 190200.0
+      },
+      {
+        "anticipo": "2026-01",
+        "tributo": "MU",
+        "vencimiento": "2026-04-07",
+        "total": 12600.0
+      },
+      {
+        "anticipo": "2026-02",
+        "tributo": "MU",
+        "vencimiento": "2026-04-27",
+        "total": 24800.0
+      },
+      {
+        "anticipo": "2026-03",
+        "tributo": "MU",
+        "vencimiento": "2026-05-26",
+        "total": 24220.0
+      },
+      {
+        "anticipos": "2024-12 y 2025-01 a 2025-10 (11 renglones)",
+        "tributo": "MU",
+        "vencimiento": "2026-06-09",
+        "total": 131670.0
+      },
+      {
+        "anticipo": "2026-0B",
+        "tributo": "MC",
+        "vencimiento": "2026-12-09",
+        "total": 2240852.27
+      }
+    ]
+  },
   "plan_iibb_san_juan": {
     "organismo": "Rentas — Provincia de San Juan (IIBB)",
     "tipo": "Plan de facilidades de pago",
@@ -769,7 +977,7 @@
     "dia_vencimiento": 15,
     "primera_cuota_fecha": "2026-06-15",
     "ultima_cuota_fecha": "2028-05-15",
-    "estado_actual": "Primera cuota vence 15/06/2026",
+    "estado_actual": "Simulación/plan cargado antes del reporte de Rentas del 23/12/2026, que muestra la deuda abierta y sin regularizar. No usar como deuda vigente (ver deuda_iibb_san_juan). Si se firmó o caducó: [no disponible — pendiente de carga].",
     "cronograma_resumen": [
       {
         "n": 1,
@@ -815,8 +1023,9 @@
       "arca_intereses_resarcitorios": 42413579,
       "subtotal_arca": 78838122,
       "macro_cuotas_pendientes_2_a_12": 37141252,
-      "iibb_san_juan_total_plan": 36425974,
-      "total_sin_moroni": 152405348
+      "iibb_san_juan_deuda_rentas_al_2026_12_23": 27933248,
+      "total_sin_moroni": 143912622,
+      "nota": "Actualizada solo la línea IIBB San Juan (23/12/2026). ARCA y Macro conservan sus valores anteriores; Macro ya no tiene 11 cuotas pendientes."
     },
     "usd": {
       "moroni_capital": 20000

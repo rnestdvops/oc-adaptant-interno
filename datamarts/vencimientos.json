@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-17",
+  "last_updated": "2026-12-23",
   "data_owner": "Ernesto Corona",
   "visibility": "socios_asesores",
   "vencimientos": [
@@ -7,6 +7,7 @@
       "fecha": "2026-06-15",
       "entidad": "BHP SA",
       "obligacion": "Primera cuota Plan IIBB San Juan",
+      "nota": "El reporte de Rentas San Juan del 23/12/2026 no muestra deuda regularizada; ver deuda_privada.json → deuda_iibb_san_juan.",
       "monto_ars": 1517748.94,
       "tipo": "pago",
       "nivel": "URGENTE",
@@ -197,6 +198,7 @@
       "fecha": "2026-07-15",
       "entidad": "BHP SA",
       "obligacion": "Cuota 2 Plan IIBB San Juan",
+      "nota": "El reporte de Rentas San Juan del 23/12/2026 no muestra deuda regularizada; ver deuda_privada.json → deuda_iibb_san_juan.",
       "monto_ars": 1517748.94,
       "tipo": "pago",
       "nivel": "ALTO",

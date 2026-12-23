@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "fecha": "23/12/2026",
+      "visibility": "socios_asesores",
+      "resumen": "Rentas San Juan (IIBB) — reporte de deuda de BHP del 23/12/2026: $27.933.247,80 sin regularizar (IIBB $25.308.905,53 más otros conceptos $2.624.342,27). Reemplaza como deuda vigente al plan de 24 cuotas cargado antes."
+    },
+    {
       "fecha": "15/12/2026",
       "visibility": "socios_asesores",
       "resumen": "Macro cuota 8 pagada el 15/12 ($4.000.000 a Equinus/Juan, un día antes del vencimiento). Conciliación con Equinus: los excedentes de las cuotas 2 a 5 y 8 suman $206.255 y las cuotas 6 y 7 quedaron cortas; saldo según comprobantes $711.243 a favor de Equinus, a confirmar un pago adicional de $500.000. Próxima: cuota 9, vence el 15/01/2027."
@@ -34,17 +39,12 @@
       "fecha": "29/10/2026",
       "visibility": "socios_asesores",
       "resumen": "Pagos registrados vía Mercado Pago: Moroni período 12 ($302.858, pagado el 29/10, 14 días después del vencimiento; próximo: período 13, vence el 15/11 por USD 203,84) y Rocío Pérez Ortiz cuota 3 ($522.088,35, pagada el 19/10). A Rocío le quedan 3 cuotas."
-    },
-    {
-      "fecha": "16/10/2026",
-      "visibility": "socios_asesores",
-      "resumen": "IIBB personal de Ernesto (Convenio Multilateral, CABA y San Juan) presentado y pagado hoy: anticipos 07/2026 $82.154,85 y 08/2026 $20.700, más 09/2026 sin importe — total $102.854,85, por sus últimas facturas."
     }
   ],
   "proposito": "Lista rotativa de las últimas actualizaciones de datos incorporadas al Commons. Se muestra al entrar al chat para invitar a preguntar sobre lo último cargado. Cada item tiene su propio campo 'visibility' — el Worker filtra por nivel de sesión igual que con el resto de los datamarts (socios/asesores/contador ven todo; inversores y demo solo los items 'publico').",
   "convencion": "Cada vez que se actualiza un datamart con un commit `data(<datamart>): <cambio> [<fecha>]`, agregar un item acá con un resumen breve orientado a invitar la pregunta, no a agotar el detalle. Mantener como máximo 6-8 items — el más nuevo primero.",
   "data_owner": "Ernesto Corona",
   "visibility": "mixta_por_item",
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-23",
   "max_items_mostrados": 6
 }
